@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calorie Lens</string>
+    <string name="settings">ตั้งค่า</string>
+    <string name="accessibility_service_label">Calorie Lens Overlay</string>
+    <string name="accessibility_service_description">ใช้สำหรับอ่านข้อความบนหน้าจอเพื่อคำนวณแคลลอรีอาหาร</string>
+    <string name="start_service">เปิดใช้งาน Overlay</string>
+    <string name="stop_service">ปิด Overlay</string>
+    <string name="api_key_hint">ใส่ Claude API Key ของคุณ</string>
+    <string name="save">บันทึก</string>
+    <string name="enable_accessibility">เปิดใช้ Accessibility Service</string>
+    <string name="grant_overlay">อนุญาต Overlay</string>
+    <string name="permission_required">ต้องการสิทธิ์เพิ่มเติม</string>
+    <string name="channel_name">Calorie Lens Service</string>
+    <string name="channel_desc">แสดง overlay คำนวณแคลลอรี</string>
+</resources>
